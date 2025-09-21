@@ -95,8 +95,6 @@ This guide provides actionable advice and best practices for product managers an
 Reference Document: [HELP Implementation Guide.md
 ](https://github.com/brianlenehan/The-Home-Emergency-Light-Protocol-HELP-Standard/blob/Specifications/HELP%20Implementation%20Guide.md)
 
-(This section would link to a separate Wiki page containing the full contents of the specification/03-implementation-guide.md file.)
-
 4. Frequently Asked Questions (FAQ)
 Q: Is this standard free to use?
 A: Yes. The HELP standard is published under a Creative Commons CC0 license, dedicating it to the public domain. It is completely free for any commercial or non-commercial use. The goal is maximum adoption.
